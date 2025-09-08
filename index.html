@@ -3,9 +3,261 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biker-zone</title>
+    <title>Biker zone</title>
+    <!-- daisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- tailwind -->
+         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+    <style>
+        .font-open-sans{
+        font-family: "Open Sans", sans-serif;
+        font-optical-sizing: auto;
+        font-style: normal;
+        font-variation-settings:
+        "wdth" 100;
+        }
+    </style>
+     
 </head>
-<body>
-    <h1>chose your bike</h1>
+<body class="font-open-sans">
+
+   <header class="lg:mx-32">
+
+        <!-- nav  -->
+        <nav>
+           <div class="navbar bg-base-100">
+                <div class="flex-1">
+                    <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+                    </div>
+                    <ul tabindex="0"class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">                        
+                        <li><a>Home</a></li>
+                        <li><a>Shop</a></li>
+                        <li><a>News</a></li>
+                        <li><a>Contact</a></li>
+                    </ul>
+                    </div>
+                    <a class="font-bold text-3xl">Biker Zone</a>
+                </div>
+                <div class="navbar-center hidden lg:flex">
+                    <ul class="menu menu-horizontal px-1">
+                        <li><a>Home</a></li>
+                        <li><a>Shop</a></li>
+                        <li><a>News</a></li>
+                        <li><a>Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <a class="btn px-6 py-3 bg-[#E76F51] text-white">Login</a>
+                </div>
+            </div>
+        </nav>
+        <!-- slider carosol -->
+
+       <div class="carousel w-full">
+            <div id="slide1" class="carousel-item relative w-full">
+                 <div class="lg:flex items-center p-8 lg:p-24 w-full bg-orange-100 ">
+                    <!-- text  -->
+                    <div class="space-y-7 flex-1 ">
+                        <h1 class="text-6xl font-bold">Ride-on R15 V4 <br> with Smile</h1>
+                        <p class="text-gray-500">Amet minim mollit non deserunt ullamco
+                          est sit aliqua  dolor do amet sint.  Velit officia consequat duis  enim velit mollit.</p>
+                        <button class="btn px-6 py-3 bg-[#E76F51] text-white">Purchase</button>
+                    </div>
+                    <!-- img -->
+                    <div class="flex-1">
+                        <img src="images/slider/bike1.png" alt="">
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                <a href="#slide4" class="btn btn-circle">❮</a>
+                <a href="#slide2" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <div id="slide2" class="carousel-item relative w-full">
+                 <div class="lg:flex items-center p-8 lg:p-24 w-full bg-orange-100">
+                    <!-- text  -->
+                    <div class="space-y-7 flex-1 ">
+                        <h1 class="text-6xl font-bold">Ride-on R15 V4 <br> with Smile</h1>
+                        <p class="text-gray-500">Amet minim mollit non deserunt ullamco
+                          est sit aliqua  dolor do amet sint.  Velit officia consequat duis  enim velit mollit.</p>
+                        <button class="btn px-6 py-3 bg-[#E76F51] text-white">Purchase</button>
+                    </div>
+                    <!-- img -->
+                    <div class="flex-1">
+                        <img src="images/slider/bike2.png" alt="">
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                <a href="#slide1" class="btn btn-circle">❮</a>
+                <a href="#slide3" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <div id="slide3" class="carousel-item relative w-full">
+                 <div class="lg:flex items-center p-8 lg:p-24 w-full bg-orange-100">
+                    <!-- text  -->
+                    <div class="space-y-7 flex-1 ">
+                        <h1 class="text-6xl font-bold">Ride-on R15 V4 <br> with Smile</h1>
+                        <p class="text-gray-500">Amet minim mollit non deserunt ullamco
+                          est sit aliqua  dolor do amet sint.  Velit officia consequat duis  enim velit mollit.</p>
+                        <button class="btn px-6 py-3 bg-[#E76F51] text-white">Purchase</button>
+                    </div>
+                    <!-- img -->
+                    <div class="flex-1">
+                        <img src="images/slider/bike3.png" alt="">
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                <a href="#slide2" class="btn btn-circle">❮</a>
+                <a href="#slide4" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <div id="slide4" class="carousel-item relative w-full">
+                 <div class="lg:flex items-center p-8 lg:p-24 w-full bg-orange-100">
+                    <!-- text  -->
+                    <div class="space-y-7 flex-1 ">
+                        <h1 class="text-6xl font-bold">Ride-on R15 V4 <br> with Smile</h1>
+                        <p class="text-gray-500">Amet minim mollit non deserunt ullamco
+                          est sit aliqua  dolor do amet sint.  Velit officia consequat duis  enim velit mollit.</p>
+                        <button class="btn px-6 py-3 bg-[#E76F51] text-white">Purchase</button>
+                    </div>
+                    <!-- img -->
+                    <div class="flex-1">
+                        <img src="images/slider/bike4.png" alt="">
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                <a href="#slide3" class="btn btn-circle">❮</a>
+                <a href="#slide1" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+        </div>
+
+    </header> 
+
+    <main class="md:container mx-auto">
+        <!-- second section -->
+
+         <!-- third section  -->
+          <section class="my-24 lg:mx-32">
+              <h2 class="text-5xl font-bold text-center mb-12">Latest Bikes</h2>
+
+                <!-- card container -->
+             <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-5">
+                  <div class="card bg-base-100  shadow-sm">
+                    <figure>
+                        <img src="images/others/latest1.png" alt="">
+                    </figure>
+                <div class="card-body space-y-3">
+                    <h2 class="card-title">super bike</h2>
+                    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                    <div class="card-actions">
+                    <button class="btn px-6 py-3 bg-[#E76F51] text-white">Read More</button>
+                    </div>
+                </div>
+             </div>
+             <div class="card bg-base-100 shadow-sm">
+                    <figure>
+                        <img src="images/others/latest2.png" alt="">
+                    </figure>
+                <div class="card-body space-y-3">
+                    <h2 class="card-title">super bike</h2>
+                    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                    <div class="card-actions">
+                    <button class="btn px-6 py-3 bg-[#E76F51] text-white">Read More</button>
+                    </div>
+                </div>
+             </div>
+             <div class="card bg-base-100  shadow-sm">
+                    <figure>
+                        <img src="images/others/latest3.png" alt="">
+                    </figure>
+                <div class="card-body space-y-3">
+                    <h2 class="card-title">super bike</h2>
+                    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
+                    <div class="card-actions">
+                    <button class="btn px-6 py-3 bg-[#E76F51] text-white">Read More</button>
+                    </div>
+                </div>
+             </div>
+             </div>
+          </section>
+
+          <!-- third section -->
+           <section class="my-28">
+                <h2 class="text-5xl font-bold text-center my-20">Frequently Asked <span class="text-[#E76F51]">Questions</span></h2>
+                <div class="hero  ">
+                    <div class="hero-content flex-col gap-10 lg:flex-row">
+                        <img src="images/others/faq.png" alt="">
+                        <div>
+                            <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                                <input type="radio" name="my-accordion-2" checked="checked" />
+                                <div class="collapse-title font-semibold">What are the most important things I should
+                                know about riding a bike?</div>
+
+                                <div class="collapse-content text-gray-500">Safety First! Always obey the rules of the road. Obey all traffic signals, signs, and laws. Get in the mindset of “driving” your bike—not just “riding” your bike. This will help you be a more focused and legally compliant bike rider. </div>
+                                </div>                                
+                                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                                <input type="radio" name="my-accordion-2" />
+                                <div class="collapse-title font-semibold">How can I tell if my helmet is old and I need a 
+                                new one?</div>
+                                <div class="collapse-content text-gray-500">Click on "Forgot Password" on the login page and follow the instructions sent to your email.</div>
+                                </div>
+                                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                                <input type="radio" name="my-accordion-2" />
+                                <div class="collapse-title font-semibold">My bike has been in storage is it safe to ride?</div>
+                                <div class="collapse-content text-gray-500">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+                                
+                                
+                                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                                <input type="radio" name="my-accordion-2" />
+                                <div class="collapse-title font-semibold">What rules should I follow when riding my bike?</div>
+                                <div class="collapse-content text-gray-500">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+
+                                
+                                <div class="collapse collapse-arrow bg-base-100 border border-base-300">
+                                <input type="radio" name="my-accordion-2" />
+                                <div class="collapse-title font-semibold">I forgot my password. What should I do?</div>
+                                <div class="collapse-content text-gray-500">Go to "My Account" settings and select "Edit Profile" to make changes.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+           </section>
+    </main>
+
+    <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content lg:p-20 p-8">
+       
+            <nav class="lg:mx-32">
+                <h6 class="footer-title">Services</h6>
+                <a class="link link-hover">Branding</a>
+                <a class="link link-hover">Design</a>
+                <a class="link link-hover">Marketing</a>
+                <a class="link link-hover">Advertisement</a>
+            </nav>
+            <nav>
+                <h6 class="footer-title">Company</h6>
+                <a class="link link-hover">About us</a>
+                <a class="link link-hover">Contact</a>
+                <a class="link link-hover">Jobs</a>
+                <a class="link link-hover">Press kit</a>
+            </nav>
+            <nav>
+                <h6 class="footer-title">Legal</h6>
+                <a class="link link-hover">Terms of use</a>
+                <a class="link link-hover">Privacy policy</a>
+                <a class="link link-hover">Cookie policy</a>
+            </nav>
+       
+    </footer>
+
 </body>
 </html>
